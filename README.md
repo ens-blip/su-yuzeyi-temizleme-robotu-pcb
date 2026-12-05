@@ -1,7 +1,7 @@
 # Su Yüzeyi Temizleme Robotu — PCB Tasarımı
 
 Bu kart, küçük su alanlarında yüzen atıkları toplamak için geliştirilen
-otonom su üstü aracının bitirme projesi kapsamında tasarlandı.
+otonom su üstü aracının pcb tasarımı.
 Kartın şematiği ve PCB yerleşimi Altium Designer ile hazırlandı.
 
 ## Proje dosyaları
