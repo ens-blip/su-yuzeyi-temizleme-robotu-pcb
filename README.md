@@ -11,7 +11,7 @@ Kartın şematiği ve PCB yerleşimi Altium Designer ile hazırlandı.
 | `Su Robotu.PrjPcb` | Altium proje dosyası |
 | `Sheet2.SchDoc` | Devre şematiği |
 | `PCB1.PcbDoc` | PCB yerleşimi ve bağlantıları |
-| `Bitirme.OutJob` | Üretim çıktılarının ayarları |
+| `Su Robotu.OutJob` | Üretim çıktılarının ayarları |
 
 ## Projeyi açma
 
